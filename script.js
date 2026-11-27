@@ -23,6 +23,7 @@ const EN = {
   d_barber:'Premium barbershop website concept featuring services, barber team, gallery and contact information.',
   d_fit:'Premium personal fitness coaching website featuring training programs, client transformations and coaching services.',
   d_tattoo:'Premium tattoo studio website featuring professional artists, tattoo styles, a curated gallery and booking experience.',
+  d_kids:'Modern website for a children\'s play center and birthday party bookings, featuring a gallery, party packages and a reservation form.',
   live:'Live Preview',
   h_serv:'What I Can Build for You.',
   s1:'Business Websites', s1d:'Professional websites that present your business, services, contact information and brand.',
