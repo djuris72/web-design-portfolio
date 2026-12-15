@@ -48,14 +48,37 @@ const EN = {
   s_mailto:'Opening your email app. The contact form is not connected to a server yet.',
   s_ok:'Thank you! Your message was sent.', s_fail:'Sending failed. Please email me directly.',
   mail_sub:'Website inquiry', mail_name:'Name', title:'Web Design & Website Development for Small Businesses',
+<<<<<<< HEAD
   desc:'I design and develop modern, professional websites for salons, barbers, fitness trainers, freelancers and small local businesses.'
+=======
+  desc:'I design and develop modern, professional websites for salons, barbers, fitness trainers, freelancers and small local businesses.',
+  og_desc:'Modern, professional websites that help businesses stand out and build trust online.',
+  logo:'web design', n1:'Home', n2:'Work', n3:'Services', n4:'About', n5:'Contact',
+  c_biz:'Business website', concept:'Concept (demo)', view:'View project',
+  cta2:"Let's Talk", f_mail:'Email', f_msg:'Message', f_send:'Send message',
+  p1d:'We discuss your business, goals and website requirements.',
+  p2d:'I create a design that matches your brand and target audience.',
+  p3d:'I build a responsive, functional website optimized for desktop and mobile.',
+  p4d:'Your website goes live and is ready for customers.',
+  s1d:'Professional websites that present your business, services, contact information and brand.',
+  s2d:'Focused landing pages designed to present a specific service, offer or product.',
+  s3d:'Beautiful online portfolios for freelancers, creatives and independent professionals.',
+  s4d:'Ongoing updates, improvements and technical support to keep websites up to date.',
+  c_ecommerce:'E-commerce',
+  d_pawe:'Premium online store for professional grooming cosmetics and dog-care equipment, featuring a product catalog, shopping cart and demo checkout.'
+>>>>>>> 45f851f (Add PAWE e-commerce demo and complete EN translations)
 };
 const SRX = {
   e_name:'Unesite ime.', e_mail:'Unesite ispravnu email adresu.', e_msg:'Napišite bar 10 karaktera.',
   s_mailto:'Otvaram vaš email program. Kontakt forma još nije povezana sa serverom.',
   s_ok:'Hvala! Vaša poruka je poslata.', s_fail:'Slanje nije uspelo. Pišite mi direktno na email.',
   mail_sub:'Upit za sajt', mail_name:'Ime', title:document.title,
+<<<<<<< HEAD
   desc:document.querySelector('meta[name=description]').content
+=======
+  desc:document.querySelector('meta[name=description]').content,
+  og_desc:document.querySelector('meta[property="og:description"]').content
+>>>>>>> 45f851f (Add PAWE e-commerce demo and complete EN translations)
 };
 
 const $ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -75,6 +98,10 @@ function setLang(l) {
   document.title = t('title');
   document.querySelector('meta[name=description]').content = t('desc');
   document.querySelector('meta[property="og:title"]').content = t('title');
+<<<<<<< HEAD
+=======
+  document.querySelector('meta[property="og:description"]').content = t('og_desc');
+>>>>>>> 45f851f (Add PAWE e-commerce demo and complete EN translations)
   try { localStorage.setItem('lang', l); } catch (e) {}
   if (!$('.err').every(x => !x.textContent)) validate();
 }
