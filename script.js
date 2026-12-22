@@ -21,6 +21,7 @@ const EN = {
   t_resp:'Responsive design', t_form:'Contact form', view:'View project', concept:'Concept (demo)',
   d_beauty:'Beauty salon website: services, price list and booking.',
   d_bloomy:'Website concept for handmade crochet products, featuring a product catalog, gallery and ordering information.',
+  d_ceca:'Website concept for showcasing products, featuring a photo gallery, product details and contact information.',
 
   d_barber:'Premium barbershop website concept featuring services, barber team, gallery and contact information.',
   d_fit:'Premium personal fitness coaching website featuring training programs, client transformations and coaching services.',
